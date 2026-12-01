@@ -1,0 +1,10 @@
+soft_constraint("UndesirableDay",1,14).
+soft_constraint("RoomUnderfill",1,13).
+soft_constraint("SameDayConflict",1,2).
+soft_constraint("RoomType",1,1).
+soft_constraint("AvoidDay",1,2).
+soft_constraint("AvoidSlot",1,2).
+soft_constraint("AvoidConsecutive",1,2).
+soft_constraint("PreferDay",-1,1).
+soft_constraint("PreferSlot",-1,1).
+soft_constraint("PreferConsecutive",-1,1).

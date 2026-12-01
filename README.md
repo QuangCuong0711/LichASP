@@ -1,20 +1,16 @@
-# UET - ASP Timetabling
+# LichASP
+
+This package includes a collection of ASP encodings for solving the UET-CBCTT problem.
+
+### REQUIREMENTS
+
+- [clingo](https://potassco.org/clingo/) (version 5 or higher)
+
+### USAGE
 
 ---
 
-This package contains a collection of ASP encodings for solving the University Course Timetabling Problem (UCTP) at VNU-UET.
-
-## REQUIREMENTS
-
----
-
-- clingo (version 5.8.0)
-
-## USAGE
-
----
-
-### NOTEBOOKS
+#### NOTEBOOKS
 
 - Simply replace the corresponding data paths and run the notebook.
 
@@ -29,6 +25,9 @@ lp_files = [
     # rules
     # "rule/hard_constraints.lp"
     # "rule/soft_constraints.lp"
+
+    # formulations
+    # "formulations/ud1.lp"
 ]
 ```
 
@@ -40,7 +39,7 @@ grounded_file = ""  # grounding file path
 
 ---
 
-### BASH
+#### BASH
 
 - For grounding, specify the `.lp` data files and then run:
 
@@ -53,6 +52,9 @@ lp_files=(
     # rules
     # "rule/hard_constraints.lp"
     # "rule/soft_constraints.lp"
+
+    # formulations
+    # "formulations/ud1.lp"
 )
 ```
 
@@ -68,11 +70,21 @@ GROUND_DIR="" # grounded file path
 
 ```bash
 # Example
-./run_solver.sh grounded_01.lp 43200 24
+./run_solver.sh grounded_01.lp 43200 4
 ```
 
 Where:
 
 - `grounded_01.lp` → grounded ASP file
 - `43200` → time limit (in seconds)
-- `24` → number of CPU cores
+- `4` → number of CPU cores
+
+### CITING
+
+_LichASP: A Modular Answer Set Programming Framework for University Course Timetabling_. (Under review)
+
+### AUTHORS
+
+- Quang Cuong Do
+- doquangcuong0711@gmail.com
+- Ungraduated VNU-UET
